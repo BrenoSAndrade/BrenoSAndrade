@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./assets/eixo-banner.svg" alt="Eixo Tecnologia em ASCII. Software, dados e automação." width="100%" />
-</p>
+<p align="center"><img src="./assets/cabecalho.svg" alt="Breno Andrade. Software, dados e automação na Eixo Tecnologia." width="100%" /></p>
 
 # Olá, eu sou o Breno Andrade
 
@@ -39,42 +37,24 @@ Também desenvolvo aplicações web e mobile. Na **EIXO Tecnologia**, reúno ess
 <img src="./assets/desenvolvimento.svg" alt="Desenvolvimento: APIs com FastAPI e Django, web com React e TypeScript, apps com React Native e Expo." width="49%" />
 </p>
 
-## Projetos em destaque
 
-<table>
-<tr>
-<td width="100%" valign="top">
-<h3>EixoLicita</h3>
-<p>Plataforma da EIXO Tecnologia para monitorar oportunidades, analisar licitações públicas e organizar documentos e propostas.</p>
-<p><strong>Python, FastAPI, Next.js, PostgreSQL e Docker.</strong></p>
-<p>Código privado.</p>
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-<h3><a href="https://github.com/BrenoSAndrade/transporte-app">Transporte Público DF</a></h3>
-<p>Análise de dados de transporte a partir de arquivos CSV, com agrupamento por KMeans e visualização dos resultados.</p>
-<p><strong>Python, Django, Pandas, scikit-learn e React.</strong></p>
-<p><a href="https://github.com/BrenoSAndrade/transporte-app">Ver projeto</a></p>
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-<h3><a href="https://github.com/BrenoSAndrade/fitflow">FitFlow</a></h3>
-<p>Aplicativo de academia para reservar aulas, escolher exercícios, registrar treinos e acompanhar estatísticas, com lembretes locais.</p>
-<p><strong>React Native, Expo, JavaScript e SQLite.</strong></p>
-<p><a href="https://github.com/BrenoSAndrade/fitflow">Ver projeto</a></p>
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-<h3><a href="https://github.com/BrenoSAndrade/cofrinho-aventureiro">Cofre Aventureiro</a></h3>
-<p>Projeto de extensão com o objetivo de ensinar educação financeira a crianças de 7 a 12 anos de forma gamificada, usando um jogo para tornar o aprendizado mais interativo e acessível.</p>
-<p><strong>React, TypeScript, Vite e Tailwind CSS.</strong></p>
-<p><a href="https://github.com/BrenoSAndrade/cofrinho-aventureiro">Ver projeto</a></p>
-</td>
-</tr>
-</table>
+## Produtos e projetos
+
+<p align="center">
+<img src="./assets/projeto-rhavi.svg" alt="Rhavi / Sofia: Agentes de atendimento e pré-vendas no WhatsApp. Qualificação de contatos, histórico de conversas e agendamento, reagendamento e lembretes de reuniões. Painel para acompanhar a operação e os atendimentos." width="49%" />
+<img src="./assets/projeto-jarvis.svg" alt="RhaviJarvis: Agente de pré-vendas por ligação, com áudio em tempo real e suporte a interrupções na conversa. Integra fila de contatos, classificação de intenção, agenda e envio de confirmação pelo WhatsApp." width="49%" />
+</p>
+<p align="center">
+<img src="./assets/projeto-licita.svg" alt="EixoLicita: Plataforma para acompanhar oportunidades em licitações públicas, organizar editais e documentos e apoiar a análise e a preparação de propostas. Ambientes separados por empresa e painel de gestão." width="49%" />
+<a href="https://eixo.ia.br"><img src="./assets/projeto-site.svg" alt="Site da Eixo Tecnologia: Site institucional que apresenta as soluções da empresa e conecta visitantes aos canais comerciais. Páginas de campanha e captação de contatos, com exportação estática e integração ao atendimento." width="49%" /></a>
+</p>
+<p align="center">
+<a href="https://github.com/BrenoSAndrade/transporte-app"><img src="./assets/projeto-transporte.svg" alt="Transporte Público DF: Aplicação para analisar a demanda de passageiros por linha a partir de arquivos CSV. Uma API em Django aplica KMeans para agrupar baixa, média e alta demanda; React apresenta tabelas e gráficos." width="49%" /></a>
+<a href="https://github.com/BrenoSAndrade/fitflow"><img src="./assets/projeto-fitflow.svg" alt="FitFlow: Aplicativo com perfis de aluno e funcionário para reservar e administrar aulas, escolher exercícios e concluir treinos. Reúne histórico, estatísticas, persistência local e lembretes de atividades." width="49%" /></a>
+</p>
+<p align="center">
+<a href="https://github.com/BrenoSAndrade/cofrinho-aventureiro"><img src="./assets/projeto-cofre.svg" alt="Cofre Aventureiro: Projeto de extensão para ensinar educação financeira a crianças de 7 a 12 anos de forma gamificada. Usa uma experiência de jogo para aproximar os conceitos de dinheiro e poupança." width="49%" /></a>
+</p>
 
 ## Experiência na prática
 
@@ -82,12 +62,7 @@ Também desenvolvo aplicações web e mobile. Na **EIXO Tecnologia**, reúno ess
 - **Automação:** processos com Python, Selenium, PyAutoGUI e n8n, incluindo uma rotina de prestação de contas que passou de três dias para poucos minutos.
 - **Qualidade e organização:** testes de software, validação de requisitos, documentação e participação em squads de BI, processos e governança.
 
-<details>
-<summary><strong>Atividade e linguagens no GitHub</strong></summary>
-<br />
-<p>
-<img src="./assets/atividade.svg" alt="Atividade registrada no GitHub, consulta de 08/12/2026." width="49%" />
-<img src="./assets/linguagens.svg" alt="Linguagens nos repositórios públicos." width="100%" />
 
-</p>
-</details>
+## Contribuições
+
+<p><img src="./assets/contribuicoes-3d.svg" alt="Calendário de contribuições em perspectiva, com dados reais do GitHub." width="100%" /></p>
