@@ -4,7 +4,7 @@
 
 **Dados, automação e desenvolvimento de software.**
 
-Sou estudante de Engenharia de Software na UCB e trabalho com Python, SQL, Power BI e automação de processos. Minha experiência passa por CNI, Ministério da Agricultura e INMET, conectando engenharia de dados, indicadores e soluções para a rotina das equipes.
+Sou formado em Engenharia de Software pela UCB e trabalho com Python, SQL, Power BI e automação de processos. Minha experiência passa por CNI, Ministério da Agricultura e INMET, conectando engenharia de dados, indicadores e soluções para a rotina das equipes.
 
 Também desenvolvo aplicações web e mobile. Na **EIXO Tecnologia**, reúno esse trabalho na construção de plataformas e sistemas para negócios.
 
